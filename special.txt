@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Spesial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff9f4;
+            color: #333;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #5a3e2b;
+            text-align: center;
+        }
+        blockquote {
+            font-style: italic;
+            background: #f9f0ea;
+            padding: 10px;
+            border-left: 5px solid #5a3e2b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pesan untuk Kamu</h1>
+    <p>Kamu hadir sebagai sosok yang tenang, teliti, dan selalu bisa diandalkan dalam setiap proses. Di balik layar, peranmu memberi dampak besar bagi berjalannya setiap ide dan program.</p>
+    <p>Kehadiranmu bukan hanya melengkapi, tapi juga menguatkan tim dengan pemikiran yang jernih dan hati yang penuh perhatian. Kamu tahu kapan harus bergerak, dan kapan cukup jadi penopang.</p>
+    <p>Kiranya Tuhan terus menuntun langkahmu dalam melayani dengan setia.</p>
+    <blockquote>
+        Kolose 3:23<br>
+        “Apapun juga yang kamu perbuat, perbuatlah dengan segenap hatimu seperti untuk Tuhan dan bukan untuk manusia.”
+    </blockquote>
+</body>
+</html>
